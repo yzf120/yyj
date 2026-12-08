@@ -1,0 +1,89 @@
+{
+  "_comment": "修改此文件即可更新页面内容，重新部署即可生效。",
+  "avatar": "assets/avatar.jpg",
+  "background": "assets/bg.jpg",
+  "name": {
+    "zh": "又又酱（无🚪）",
+    "en": "Youyou · No Door 🚪"
+  },
+  "bio": {
+    "zh": "又又酱 vlog · 白虎 · 全国可飞",
+    "en": "Youyou · Vlog · Natural Beauty · Available Nationwide"
+  },
+  "signature": {
+    "zh": "又又酱 ❤️ 原创博主 · vlog · 白虎 · 全国可飞",
+    "en": "Youyou ❤️ Original Creator · Vlog · Lifestyle · Available Nationwide"
+  },
+  "footer": {
+    "zh": "世界很大，刚好遇见你 ❤️",
+    "en": "So glad our paths crossed ❤️"
+  },
+  "ui": {
+    "copied": {
+      "zh": "已复制",
+      "en": "Copied"
+    },
+    "copyFailed": {
+      "zh": "复制失败，请手动复制",
+      "en": "Copy failed, please copy manually"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "zh": "电报联系方式",
+        "en": "Telegram"
+      },
+      "icon": "✈️",
+      "badgeColor": "#229ED9",
+      "links": [
+        {
+          "icon": "👥",
+          "label": {
+            "zh": "又又酱的 TG 群",
+            "en": "Youyou's Telegram Group"
+          },
+          "desc": {
+            "zh": "@yyj20061",
+            "en": "@yyj20061"
+          },
+          "url": "https://t.me/yyj20061"
+        },
+        {
+          "icon": "✈️",
+          "label": {
+            "zh": "又又酱的个人电报",
+            "en": "Youyou's Personal Telegram"
+          },
+          "desc": {
+            "zh": "@yyj2004",
+            "en": "@yyj2004"
+          },
+          "url": "https://t.me/yyj2004"
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "短信",
+        "en": "SMS"
+      },
+      "icon": "💬",
+      "badgeColor": "#34C759",
+      "links": [
+        {
+          "icon": "💬",
+          "label": {
+            "zh": "短信联系",
+            "en": "Text me"
+          },
+          "desc": {
+            "zh": "18960741160",
+            "en": "18960741160"
+          },
+          "url": "sms:18960741160"
+        }
+      ]
+    }
+  ]
+}
